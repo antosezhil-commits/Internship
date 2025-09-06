@@ -1,0 +1,19 @@
+/* Remove the purple gradient background and set body to white */
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background: #ffffff;   /* Full white background */
+  color: #111;
+  
+}
+
+/* Remove max-width centering, stretch app full width */
+.app-root {
+  width: 100%;          /* take full width */
+  max-width: none;       /* remove restriction */
+  margin: 0;             /* no auto-center */
+  padding: 20px;         /* safe padding */
+  background: #ffffff;   /* ensure white layer */
+  min-height: 100vh;     /* cover full screen */
+}
+
